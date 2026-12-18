@@ -9,6 +9,11 @@
 #   Dashboard UI: http://localhost:80
 #   Ingestion API: http://localhost:8000
 #   API Docs:      http://localhost:8000/docs
+#
+# Connect your agents (no code changes):
+#   pip install marg-sdk
+#   marg setup --admin-token $MARG_ADMIN_TOKEN --write-env   # creates project + API key -> MARG_DSN
+#   marg-run python your_agent.py
 # =============================================================================
 
 version: "3.8"
