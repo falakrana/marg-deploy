@@ -34,7 +34,7 @@ Integration takes **no code changes** for most apps. Pick the lightest option th
 
 ### 1. Install the SDK
 ```bash
-pip install marg-sdk                 # add extras if you like: "marg-sdk[openai,anthropic,langchain,mcp]"
+pip install marg-sdk                 # add extras if you like: "marg-sdk[openai,anthropic,groq,langchain,mcp]"
 ```
 
 ### 2. Create a project + API key (once)
@@ -62,7 +62,7 @@ export MARG_DSN="http://<api_key>@localhost:8000/default"     # PowerShell: $env
 | **One line** | `import marg_sdk; marg_sdk.init()` at startup | apps you can edit |
 | **Explicit spans** | decorators (see below) | custom code, fine-grained control |
 
-**Zero code** — OpenAI, Anthropic, LangChain/LangGraph and MCP calls are traced automatically:
+**Zero code** — OpenAI, Anthropic, Groq, LangChain/LangGraph and MCP calls are traced automatically:
 ```bash
 marg-run python agent.py              # one run per top-level call
 marg-run --session python agent.py    # whole script = one run (recommended for scripts)
