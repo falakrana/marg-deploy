@@ -42,7 +42,7 @@ The ingestion API needs a project API key. One command creates both and prints a
 connection string (DSN):
 
 ```bash
-marg setup --admin-token <MARG_ADMIN_TOKEN> --write-env
+marg setup --admin-token <MARG_ADMIN_TOKEN> --project my-project-name --write-env
 # -> MARG_DSN=http://<api_key>@localhost:8000/default   (also written to ./.env)
 ```
 
